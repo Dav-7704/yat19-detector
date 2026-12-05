@@ -1,0 +1,13 @@
+split,pages,version,class,reference,true_positive,false_positive,false_negative,precision,recall,ap50,ap50_95
+test,24,original,stamp,6,6,8,0,0.428571,1.000000,0.833663,0.637030
+test,24,original,signature,59,6,12,53,0.333333,0.101695,0.131097,0.028429
+test,24,hybrid-balanced,stamp,6,6,8,0,0.428571,1.000000,0.833663,0.637030
+test,24,hybrid-balanced,signature,59,11,9,48,0.550000,0.186441,0.261177,0.074880
+test,24,hybrid-sensitive,stamp,6,6,8,0,0.428571,1.000000,0.833663,0.637030
+test,24,hybrid-sensitive,signature,59,18,57,41,0.240000,0.305085,0.261177,0.074880
+holdout,12,original,stamp,9,5,3,4,0.625000,0.555556,0.675500,0.256109
+holdout,12,original,signature,48,1,8,47,0.111111,0.020833,0.026316,0.009846
+holdout,12,hybrid-balanced,stamp,9,5,3,4,0.625000,0.555556,0.675500,0.256109
+holdout,12,hybrid-balanced,signature,48,3,8,45,0.272727,0.062500,0.114156,0.046284
+holdout,12,hybrid-sensitive,stamp,9,5,3,4,0.625000,0.555556,0.675500,0.256109
+holdout,12,hybrid-sensitive,signature,48,11,35,37,0.239130,0.229167,0.114156,0.046284
